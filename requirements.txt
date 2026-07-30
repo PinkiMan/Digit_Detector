@@ -1,0 +1,7 @@
+torch
+torchvision
+Pillow
+tensorboard
+wandb
+tqdm
+customtkinter
