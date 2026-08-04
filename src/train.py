@@ -54,7 +54,7 @@ def main():
 
     # data augmentation
     train_transform = transforms.Compose([
-        transforms.RandomAffine(degrees=15, translate=(0.1, 0.1), scale=(0.8, 1.2)),
+        transforms.RandomAffine(degrees=15, translate=(0.1, 0.1), scale=(0.1, 1.2)),
         transforms.ToTensor(),
         transforms.Normalize((0.1307,), (0.3081,))
     ])
