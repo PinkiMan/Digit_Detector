@@ -1,10 +1,10 @@
-# Real-Time Digit Detector
+# Real-Time Digit Classifier
 
 [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![Weights & Biases](https://img.shields.io/badge/Weights_&_Biases-FFBE00?style=for-the-badge&logo=WeightsAndBiases&logoColor=white)](https://wandb.ai/)
 [![CustomTkinter](https://img.shields.io/badge/CustomTkinter-1f2937?style=for-the-badge&logo=python&logoColor=blue)](https://github.com/TomSchimansky/CustomTkinter)
 
-An end-to-end machine learning project. It bridges the gap between training a Convolutional Neural Network (CNN) and deploying it into a modern, borderless desktop app for real-time detection.
+An end-to-end machine learning project. It bridges the gap between training a Convolutional Neural Network (CNN) and deploying it into a modern, borderless desktop app for real-time classification.
 
 ![Demo](data/imgs/screen_shot.png)
 
@@ -18,7 +18,7 @@ While training a model on the MNIST dataset is a common starting point, this rep
 
 ## Features
 
-* **Real-time Detection:** Zero-lag predictions updated on every mouse motion event.
+* **Real-time Classification:** Zero-lag predictions updated on every mouse motion event.
 * **Confidence Tracking:** Dynamic UI elements (colors and progress bars) that react to the model's Softmax confidence distribution.
 * **Clean OOP Architecture:** Highly modular codebase separated into model architecture, training lifecycle, execution scripts, and UI.
 * **Tqdm Integrations:** Clean, synchronized console outputs during training without buffer overlap.
@@ -26,10 +26,10 @@ While training a model on the MNIST dataset is a common starting point, this rep
 ## 📁 Project Structure
 
 ```text
-digit-detector/
+digit_classification/
 ├── data/                  # Auto-generated (datasets, models, logs)
 ├── src/
-│   ├── app.py             # GUI and real-time detection
+│   ├── app.py             # GUI and real-time classification
 │   ├── model.py           # CNN architecture definition
 │   ├── train.py           # Configuration and training script entry point
 │   └── trainer.py         # PyTorchTrainer class (training loop, W&B, checkpoints)
